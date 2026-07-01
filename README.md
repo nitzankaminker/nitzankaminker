@@ -54,4 +54,4 @@ Currently, I am available for freelance and contract AI development projects.
 
 💼 LinkedIn
 
-[https://linkedin.com/in/nitzanmonfred](https://www.linkedin.com/in/nitzanmonfred/)
+https://www.linkedin.com/in/nitzankaminker/
